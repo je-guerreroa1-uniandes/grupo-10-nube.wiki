@@ -1,4 +1,4 @@
-# Documentación arquitectura
+## Documentación arquitectura
 
-# Enunciado del proyecto
-# Requerimientos
+## [Enunciado del proyecto](Enunciado-del-proyecto)
+## [Requerimientos](Requerimientos)
