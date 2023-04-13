@@ -1,3 +1,3 @@
 Bienvenido a la wiki grupo-10-nube!
 
-# [Acuerdos de equipo](acuerdos-equipo)
+## [Acuerdos de equipo](acuerdos-equipo)
