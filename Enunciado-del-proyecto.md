@@ -19,8 +19,8 @@ El modelo general de funcionamiento de la aplicación se basa en crear una cuent
     Doc, Docx, PPT, PPTx, XLSX, ODT
 
     * La aplicación permite comprimir archivos con diferentes utilidades y/o algoritmos:
-    **ZIP, 7Z, TAR.GZ, TAR.BZ2**
+    ZIP, 7Z, TAR.GZ, TAR.BZ2
 
-**Nota: Solo se selecciona una categoría de conversión, el profesor y los monitores le estarán indicando cuál será abordada en esta versión del curso.  Para este periodo solo realizaremos compresión de archivos, seleccione 3 de los algoritmos de compresión listados. ** 
+**Nota: Solo se selecciona una categoría de conversión, el profesor y los monitores le estarán indicando cuál será abordada en esta versión del curso.  Para este periodo solo realizaremos compresión de archivos, seleccione 3 de los algoritmos de compresión listados.** 
 
 Para esto la compañía de cloud debe desarrollar el backend de la aplicación web que les permita a los usuarios interesados utilizar la plataforma. Usted y su equipo de trabajo deben desarrollar ese backend (API REST) en el contexto de este curso.
