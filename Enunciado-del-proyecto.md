@@ -18,7 +18,7 @@ El modelo general de funcionamiento de la aplicación se basa en crear una cuent
     * La aplicación permite convertir documentos a formato PDF:
     Doc, Docx, PPT, PPTx, XLSX, ODT
 
-    ***La aplicación permite comprimir archivos con diferentes utilidades y/o algoritmos:**
+    * La aplicación permite comprimir archivos con diferentes utilidades y/o algoritmos:
     **ZIP, 7Z, TAR.GZ, TAR.BZ2**
 
 **Nota: Solo se selecciona una categoría de conversión, el profesor y los monitores le estarán indicando cuál será abordada en esta versión del curso.  Para este periodo solo realizaremos compresión de archivos, seleccione 3 de los algoritmos de compresión listados. ** 
