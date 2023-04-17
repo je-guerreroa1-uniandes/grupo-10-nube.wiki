@@ -15,3 +15,4 @@
 
 ## Diagrama de despliegue
 
+![image](https://user-images.githubusercontent.com/111321588/232370272-e23f9be3-e902-4134-87d5-56428597eb26.png)
