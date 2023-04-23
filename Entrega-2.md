@@ -66,6 +66,14 @@
 
 4. Realizar la configuración de la NFS
 
+5. entrar en la carpeta ./docker
+
+> `cd ./docker`
+
+6. Ejecutar el script para iniciar el docker compose para las base de datos
+
+> `sudo sh ./start-api.sh`
+
 ## Worker asíncrono
 
 1. Crear una instancia para las bases de datos, posteriormente se migrará a Cloud SQL:
@@ -86,3 +94,11 @@
 > `sudo sh ./server/scripts/entrega1/setup-machine.sh `
 
 4. Realizar la configuración de la NFS
+
+5. entrar en la carpeta ./docker
+
+> `cd ./docker`
+
+6. Ejecutar el script para iniciar el docker compose para las base de datos
+
+> `sudo sh ./start-jobs.sh`
