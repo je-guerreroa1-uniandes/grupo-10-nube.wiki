@@ -1,3 +1,4 @@
+## Entrega 1
 1. (8%) Desarrollar y exponer un servicio REST (POST) para crear una cuenta de usuario en la aplicación. Para crear una cuenta se deben especificar los campos: usuario, correo electrónico y contraseña. El correo electrónico debe ser único en la plataforma dado que este se usa para la autenticación de los usuarios en la aplicación.
 2. (8%) Desarrollar y exponer un servicio REST (POST) para iniciar sesión en la aplicación web, el usuario provee el correo electrónico/usuario y la contraseña con la que creó la cuenta de usuario en la aplicación. La aplicación retorna un token de sesión si el usuario se autenticó de forma correcta, de lo contrario indica un error de autenticación y no permite utilizar los recursos de la aplicación.
 3. (10%) Desarrollar y exponer un servicio REST (GET) para listar todas las tareas de conversión de un usuario, el servicio entrega el identificador de la tarea, el nombre y la extensión del archivo original, a qué extensión desea convertir y si está disponible o no. El usuario debe proveer el token de autenticación para realizar dicha operación.
@@ -7,3 +8,5 @@
 7. (10%) Desarrollar y exponer un servicio REST (DELETE) para borrar el archivo original y el archivo convertido de un usuario, si y sólo si el estado del proceso de conversión es Disponible. El usuario debe proveer el identificador de la tarea y el token de autenticación para realizar dicha operación.
 8. (5%) Documento de arquitectura de la aplicación.
 9. (9%) Colecciones, documentación y escenarios de pruebas en POSTMAN.
+
+## Entrega 2
