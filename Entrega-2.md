@@ -12,10 +12,47 @@
 
 ## Configuración NFS servidor
 
+1. Crear una instancia para las bases de datos, posteriormente se migrará a Cloud SQL:
 
+> <img width="1077" alt="Screenshot 2023-04-23 at 1 17 27 PM" src="https://user-images.githubusercontent.com/98400664/233857646-3e383963-3d14-4154-8600-b3c4c472c491.png">
+
+2. Ingresar a la terminal ssh de la VM
+
+> <img width="849" alt="Screenshot 2023-04-23 at 1 28 16 PM" src="https://user-images.githubusercontent.com/98400664/233858160-5f0bd680-5d34-42c2-911d-6df3c9f79029.png">
+
+3. Instalar el paquete para habilitar el servidor NFS en la VM
+
+> `sudo apt-get update`
+
+> `sudo apt install nfs-kernel-server`
+
+4. Crear la carpeta que se va a compartir por parte de la NFS
+
+> `sudo mkdir /var/nfs/general -p`
+
+5. Configuration de acceso a la carpeta para los cliente del NFS, se otorga acceso root al ser tareas realizadas dentro de la misma granja de servidores
+
+> `sudo chown nobody:nogroup /var/nfs/general`
+
+6. Exponer carpetas creadas
+
+> `sudo nano /etc/exports`
+
+7. Reiniciar servicio de NFS como servidor
+
+> `sudo systemctl restart nfs-kernel-server`
 
 ## Configuración NFS cliente
 
+1. Ingresar a la terminal ssh de la VM
+
+> <img width="849" alt="Screenshot 2023-04-23 at 1 28 16 PM" src="https://user-images.githubusercontent.com/98400664/233858160-5f0bd680-5d34-42c2-911d-6df3c9f79029.png">
+
+2. Instalar el paquete para habilitar la NFS como cliente en la VM
+
+> `sudo apt-get update`
+
+> `sudo apt install nfs-common`
 
 ## Pasos para la creación de las imágenes manualmente
 
