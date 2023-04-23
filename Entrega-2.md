@@ -7,6 +7,7 @@
 * VM usada ....
 2. Ingresar a la terminal ssh de la VM
 3. Clonar el código del proyecto
+
 ` 1  sudo apt-get update
   2  git clone https://github.com/je-guerreroa1-uniandes/grupo-10-nube.git`
 3. Ejecutar el script dentro de la carpeta ./
