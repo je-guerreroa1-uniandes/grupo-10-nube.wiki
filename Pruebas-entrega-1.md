@@ -5,10 +5,10 @@
 ### Herramienta: Apache benchmark
 #### Condiciones
 
-##### Endpoint: http://127.0.0.1:3000/api/auth/login
-##### Concurrencia: 100
-##### Peticiones: 1000
-##### Datos de la prueba: [report.csv](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/files/11279059/report.csv)
+* Endpoint: http://127.0.0.1:3000/api/auth/login
+* Concurrencia: 100
+* Peticiones: 1000
+* Datos de la prueba: [report.csv](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/files/11279059/report.csv)
 
 ### Conclusiones
 
@@ -23,10 +23,10 @@
 ### Herramienta: Apache benchmark
 #### Condiciones
 
-##### Endpoint: http://127.0.0.1:3000/api/tasks\?max\=3\&order\=1
-##### Concurrencia: 100
-##### Peticiones: 1000
-##### Datos de la prueba: [report.csv](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/files/11279065/report.csv)
+* Endpoint: http://127.0.0.1:3000/api/tasks\?max\=3\&order\=1
+* Concurrencia: 100
+* Peticiones: 1000
+* Datos de la prueba: [report.csv](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/files/11279065/report.csv)
 
 ### Conclusiones
 
