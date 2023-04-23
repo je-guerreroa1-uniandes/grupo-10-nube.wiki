@@ -1,0 +1,14 @@
+## Cambios en arquitectura
+## Pasos para la creación de las imágenes manualmente
+
+### Database
+
+1. Crear una instancia para las bases de datos, posteriormente se migrará a Cloud SQL
+* VM usada ....
+2. Ingresar a la terminal ssh de la VM
+3. Clonar el código del proyecto
+` 1  sudo apt-get update
+  2  git clone https://github.com/je-guerreroa1-uniandes/grupo-10-nube.git`
+3. Ejecutar el script dentro de la carpeta ./
+4. entrar en la carpeta ./docker
+5. 
