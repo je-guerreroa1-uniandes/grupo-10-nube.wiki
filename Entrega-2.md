@@ -49,6 +49,16 @@
 
 > `sudo sh ./start-db.sh`
 
+### Para detener aplicaciones en docker
+
+1. entrar en la carpeta ./docker
+
+> `cd ./docker`
+
+2. Ejecutar el script para iniciar el docker compose para las base de datos
+
+> `sudo sh ./start-db.sh`
+
 ## API
 
 1. Crear una instancia para las bases de datos, posteriormente se migrará a Cloud SQL:
@@ -68,13 +78,23 @@
 
 > `sudo sh ./server/scripts/entrega1/setup-machine.sh `
 
-4. Realizar la configuración de la NFS
+4. Realizar la configuración de la NFS, si no se ha realizado previamente
 
 5. entrar en la carpeta ./docker
 
 > `cd ./docker`
 
 6. Ejecutar el script para iniciar el docker compose para las base de datos
+
+> `sudo sh ./start-api.sh`
+
+### Para detener aplicaciones en docker
+
+1. entrar en la carpeta ./docker
+
+> `cd ./docker`
+
+2. Ejecutar el script para iniciar el docker compose para las base de datos
 
 > `sudo sh ./start-api.sh`
 
@@ -97,12 +117,22 @@
 
 > `sudo sh ./server/scripts/entrega1/setup-machine.sh `
 
-4. Realizar la configuración de la NFS
+4. Realizar la configuración de la NFS, si no se ha realizado previamente
 
 5. entrar en la carpeta ./docker
 
 > `cd ./docker`
 
 6. Ejecutar el script para iniciar el docker compose para las base de datos
+
+> `sudo sh ./start-jobs.sh`
+
+### Para detener aplicaciones en docker
+
+1. entrar en la carpeta ./docker
+
+> `cd ./docker`
+
+2. Ejecutar el script para iniciar el docker compose para las base de datos
 
 > `sudo sh ./start-jobs.sh`
