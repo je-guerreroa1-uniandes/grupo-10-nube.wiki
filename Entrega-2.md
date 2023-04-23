@@ -54,6 +54,8 @@ Se debe ejecutar el comando `sudo nano /etc/exports` para ingresar las direccion
 
 ## Configuración NFS cliente
 
+> **Nota: Tener en cuenta la dirección IP reservada para la NFS, para evitar problemas de conexión **
+
 1. Ingresar a la terminal ssh de la VM
 
 > <img width="849" alt="Screenshot 2023-04-23 at 1 28 16 PM" src="https://user-images.githubusercontent.com/98400664/233858160-5f0bd680-5d34-42c2-911d-6df3c9f79029.png">
@@ -76,7 +78,29 @@ Se debe ejecutar el comando `sudo nano /etc/exports` para ingresar las direccion
 
 <img width="380" alt="Screenshot 2023-04-23 at 3 18 22 PM" src="https://user-images.githubusercontent.com/98400664/233863686-00267a62-3c96-477b-a91e-3bdf9d912c99.png">
 
+6. Agregar la sentencia para montar la carpeta NFS editando el archivo
+
+> `sudo nano /etc/fstab`
+
+<img width="831" alt="Screenshot 2023-04-23 at 3 31 42 PM" src="https://user-images.githubusercontent.com/98400664/233864639-c69a5e66-c2bf-413b-9941-d94344ed34fb.png">
+
+> ** Nota: En caso de tener problemas de conectividad con el servidor NFS se puede modificar el parámetro actimeo para aumentar la cache de los archivos en la NFS **
+
 ## Pasos para la creación de las imágenes manualmente
+
+### Consideraciones para garantizar la conexión entre instancias
+
+1. Actualizar la configuración para conectar con bases de datos del lado del API
+
+> **Nota: Teniendo en cuenta las direcciones IP para la instancia de base de datos y el puerto de acceso **
+
+![Screenshot 2023-04-23 at 3 23 47 PM](https://user-images.githubusercontent.com/98400664/233864087-230edd0d-e4d1-4077-99ad-09fbf224cb9a.png)
+
+2. Actualizar la configuración para conectar con base de datos del lado del worker
+
+> **Nota: Teniendo en cuenta las direcciones IP para la instancia de base de datos y el puerto de acceso **
+
+![Screenshot 2023-04-23 at 3 25 44 PM](https://user-images.githubusercontent.com/98400664/233864206-eaf162d5-a770-4556-bce0-48e713e31261.png)
 
 ### Bases de datos
 
