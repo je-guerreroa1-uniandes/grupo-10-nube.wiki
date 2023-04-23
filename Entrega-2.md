@@ -1,6 +1,12 @@
 ## Cambios en arquitectura
 ## Pasos para la creación de las imágenes manualmente
 
+### Direcciones IP para las instancias
+
+<img width="1656" alt="Screenshot 2023-04-23 at 1 22 58 PM" src="https://user-images.githubusercontent.com/98400664/233857924-7de2677d-e550-43e6-8393-efad0e0e152c.png">
+
+> *Nota:* Tener en cuenta la reserva de direcciones para evitar que se modifiquen dinámicamente al reiniciar las VMs
+
 ### Database
 
 1. Crear una instancia para las bases de datos, posteriormente se migrará a Cloud SQL:
