@@ -6,6 +6,10 @@
 
 > **Nota: Tener en cuenta la reserva de direcciones para evitar que se modifiquen dinámicamente al reiniciar las VMs**
 
+## Instancias configuradas al final de esta guía
+
+<img width="508" alt="Screenshot 2023-04-23 at 1 33 33 PM" src="https://user-images.githubusercontent.com/98400664/233858378-4182a3a9-6105-4318-8be4-8b806367fe0c.png">
+
 ## Configuración NFS servidor
 
 
