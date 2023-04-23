@@ -1,5 +1,7 @@
 ## Cambios en arquitectura
 
+![DiagramaDespliegueEntrega2](https://user-images.githubusercontent.com/98400664/233864916-d4a0e7cf-5068-41d4-b403-10098c951aef.jpg)
+
 ## Direcciones IP para las instancias
 
 <img width="1656" alt="Screenshot 2023-04-23 at 1 22 58 PM" src="https://user-images.githubusercontent.com/98400664/233857924-7de2677d-e550-43e6-8393-efad0e0e152c.png">
