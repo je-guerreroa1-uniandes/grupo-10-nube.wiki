@@ -36,11 +36,21 @@
 
 6. Exponer carpetas creadas
 
-> `sudo nano /etc/exports`
+Se debe ejecutar el comando `sudo nano /etc/exports` para ingresar las direcciones que tendrán acceso a la NFS
+
+<img width="738" alt="Screenshot 2023-04-23 at 3 12 04 PM" src="https://user-images.githubusercontent.com/98400664/233863384-efc5f96f-73a9-496a-a7a2-58a4b0efd15e.png">
+
 
 7. Reiniciar servicio de NFS como servidor
 
 > `sudo systemctl restart nfs-kernel-server`
+
+8. Comando para validar el acceso a las carpetas compartidas
+
+> `sudo exportfs`
+
+<img width="338" alt="Screenshot 2023-04-23 at 3 13 51 PM" src="https://user-images.githubusercontent.com/98400664/233863426-93a104d9-1714-40f0-8ae3-f8675c18a294.png">
+
 
 ## Configuración NFS cliente
 
@@ -53,6 +63,18 @@
 > `sudo apt-get update`
 
 > `sudo apt install nfs-common`
+
+3. Crear la carpeta que apuntara a la carpeta en la NFS
+
+> `sudo mkdir -p /nfs/general`
+
+4. Montar en la carpeta creada la referencia a la carpeta compartida en la NFS
+
+> `sudo mount 10.128.0.3:/var/nfs/general /nfs/general`
+
+5. Haciendo uso del comando `du -sh /nfs/general` se puede validar el estado de la carpeta vinculada a la NFS
+
+<img width="380" alt="Screenshot 2023-04-23 at 3 18 22 PM" src="https://user-images.githubusercontent.com/98400664/233863686-00267a62-3c96-477b-a91e-3bdf9d912c99.png">
 
 ## Pasos para la creación de las imágenes manualmente
 
