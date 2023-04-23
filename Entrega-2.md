@@ -14,6 +14,16 @@
 
 > `git clone https://github.com/je-guerreroa1-uniandes/grupo-10-nube.git`
 
-3. Ejecutar el script dentro de la carpeta ./
+3. Ejecutar el script para realizar la configuración inicial de la VM:
+
+> `cd grupo-10-nube/`
+
+> `sudo sh ./server/scripts/entrega1/setup-machine.sh `
+
 4. entrar en la carpeta ./docker
+
+> `cd ./docker`
+
 5. Ejecutar el script para iniciar el docker compose para las base de datos
+
+> `sudo sh ./start-db.sh`
