@@ -40,7 +40,9 @@ Información técnica asociada con:
 ### La descripción de la arquitectura del sistema (a nivel de aplicación y a nivel de infraestructura).
 
 ** Sistema bajo pruebas **
+
 Cada una de las máquinas virtuales cuenta con las siguientes especificaciones de infraestructura:
+
 <img width="555" alt="Screenshot 2023-04-24 at 10 32 04 AM" src="https://user-images.githubusercontent.com/98400664/234044786-202e74c0-ec27-42c3-a1e3-cd6f5e98eaf9.png">
 
 Cada una corre con la imagen de un sistema operativo Linux, distribución Ubuntu 18.04 LTS
