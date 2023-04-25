@@ -62,3 +62,36 @@ Para nuestro análisis haremos uso de la herramienta JMeter, en una instancia qu
 * Tiempo de Respuesta (Response Time): Para el escenario de carga, tomaremos de referencia el tiempo que se demora en responder a las diferentes peticiones realizadas.
 
 * Capacidad de Procesamiento (Throughput): Para el escenario de capacidad, tomaremos de referencia la cantidad de trabajo que puede realizar el sistema en un periodo de tiempo, en este caso por minuto. Buscando el punto en el que se degrada el tiempo de respuesta.
+
+## Resultados
+
+> ** Nota: se presentó un error en la instancia de JMeter y no pudimos culminar las pruebas. Las realizamos desde un JMeter local al sistema desplegado en la nuble de google **
+>![Screenshot 2023-04-24 at 7 44 52 PM](https://user-images.githubusercontent.com/98400664/234148073-029ad7e6-d104-44a0-82f5-f5afd11ddd0c.png)
+
+### Escenario 1 - Escenario de carga
+** Datos usados para la prueba **
+
+![Screenshot 2023-04-24 at 10 12 48 PM](https://user-images.githubusercontent.com/98400664/234165387-e2efbfe4-b024-4896-95db-b7d2590c1b3a.png)
+
+Tomando en cuenta 30 peticiones repartidas en 30 segundos, realizando un total de 1 petición por segundo. Permite al sistema mantener la condición de que la latencia en la respuesta sea igual o menos a 1500ms
+
+** Gráfico de la respuesta **
+
+![Screenshot 2023-04-24 at 11 02 54 PM](https://user-images.githubusercontent.com/98400664/234171668-8e6d4a23-d7d0-4ff6-8d57-d26c33801550.png)
+
+### Escenario 2 - Escenario de capacidad
+** Datos usados para la prueba **
+
+![Uploading Screenshot 2023-04-24 at 11.04.21 PM.png…]()
+
+Tomando en cuenta el objetivo en cuanto a la latencia en la respuesta, incrementando la cantidad de peticiones hasta llegar los 10 minutos por archivo.
+Lo más cercano antes de que el sistema desde de fallar en responder, es realizar 5000 peticiones simultaneas distribuidas en una ventana de 60 segundos. Teniendo una taza de peticiones de 83 peticiones por segundo. 
+
+** Gráfico de la respuesta **
+
+![Screenshot 2023-04-24 at 11 01 41 PM](https://user-images.githubusercontent.com/98400664/234171583-5ff7ef5f-9bfa-48f3-bbbd-b23a59e57b67.png)
+
+## Conclusiones
+
+* El sistema tiene la capacidad de transformar un archivo en 1500ms sin comprometer la capacidad de respuesta del sistema. 
+* El sistema no alcanza a tener una latencia de 10 minutos en las peticiones nuevas. Lo mas cercano fue de 1 minuto por archivos nuevo, antes de dejar de responder.
