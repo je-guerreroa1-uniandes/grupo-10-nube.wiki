@@ -82,7 +82,7 @@ Tomando en cuenta 30 peticiones repartidas en 30 segundos, realizando un total d
 ### Escenario 2 - Escenario de capacidad
 ** Datos usados para la prueba **
 
-![Uploading Screenshot 2023-04-24 at 11.04.21 PM.png…]()
+![Screenshot 2023-04-24 at 11 13 44 PM](https://user-images.githubusercontent.com/98400664/234172820-079d9d9e-c22b-4cd2-80ba-f1732b08860a.png)
 
 Tomando en cuenta el objetivo en cuanto a la latencia en la respuesta, incrementando la cantidad de peticiones hasta llegar los 10 minutos por archivo.
 Lo más cercano antes de que el sistema desde de fallar en responder, es realizar 5000 peticiones simultaneas distribuidas en una ventana de 60 segundos. Teniendo una taza de peticiones de 83 peticiones por segundo. 
