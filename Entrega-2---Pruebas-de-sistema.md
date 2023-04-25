@@ -77,7 +77,7 @@ Tomando en cuenta 30 peticiones repartidas en 30 segundos, realizando un total d
 
 ** Gráfico de la respuesta **
 
-![Screenshot 2023-04-24 at 11 02 54 PM](https://user-images.githubusercontent.com/98400664/234171668-8e6d4a23-d7d0-4ff6-8d57-d26c33801550.png)
+![Screenshot 2023-04-24 at 11 21 39 PM](https://user-images.githubusercontent.com/98400664/234173806-2a903d93-6d4e-43c5-beb3-81916a11b5d2.png)
 
 ### Escenario 2 - Escenario de capacidad
 ** Datos usados para la prueba **
