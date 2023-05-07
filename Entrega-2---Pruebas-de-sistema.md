@@ -39,7 +39,7 @@ Las pruebas a realizar estarán orientadas a satisfacer dos escenarios:
 Información técnica asociada con:
 ### La descripción de la arquitectura del sistema (a nivel de aplicación y a nivel de infraestructura).
 
-** Sistema bajo pruebas **
+**Sistema bajo pruebas**
 
 Cada una de las máquinas virtuales cuenta con las siguientes especificaciones de infraestructura:
 
@@ -47,7 +47,7 @@ Cada una de las máquinas virtuales cuenta con las siguientes especificaciones d
 
 Cada una corre con la imagen de un sistema operativo Linux, distribución Ubuntu 18.04 LTS
 
-** Maquina virtual con JMeter **
+**Maquina virtual con JMeter**
 
 Se va a realizar el montaje de JMeter en una máquina virtual con las siguientes características de infraestructura:
 <img width="544" alt="Screenshot 2023-04-24 at 10 46 23 AM" src="https://user-images.githubusercontent.com/98400664/234049046-e5d764e1-c411-4143-9a4c-1bf53bfaf02e.png">
@@ -65,29 +65,29 @@ Para nuestro análisis haremos uso de la herramienta JMeter, en una instancia qu
 
 ## Resultados
 
-> ** Nota: se presentó un error en la instancia de JMeter y no pudimos culminar las pruebas. Las realizamos desde un JMeter local al sistema desplegado en la nuble de google **
+> **Nota:** Se presentó un error en la instancia de JMeter y no pudimos culminar las pruebas. Las realizamos desde un JMeter local al sistema desplegado en la nuble de google.
 >![Screenshot 2023-04-24 at 7 44 52 PM](https://user-images.githubusercontent.com/98400664/234148073-029ad7e6-d104-44a0-82f5-f5afd11ddd0c.png)
 
 ### Escenario 1 - Escenario de carga
-** Datos usados para la prueba **
+**Datos usados para la prueba**
 
 ![Screenshot 2023-04-24 at 10 12 48 PM](https://user-images.githubusercontent.com/98400664/234165387-e2efbfe4-b024-4896-95db-b7d2590c1b3a.png)
 
 Tomando en cuenta 30 peticiones repartidas en 30 segundos, realizando un total de 1 petición por segundo. Permite al sistema mantener la condición de que la latencia en la respuesta sea igual o menos a 1500ms
 
-** Gráfico de la respuesta **
+**Gráfico de la respuesta**
 
 ![Screenshot 2023-04-24 at 11 21 39 PM](https://user-images.githubusercontent.com/98400664/234173806-2a903d93-6d4e-43c5-beb3-81916a11b5d2.png)
 
 ### Escenario 2 - Escenario de capacidad
-** Datos usados para la prueba **
+**Datos usados para la prueba**
 
 ![Screenshot 2023-04-24 at 11 13 44 PM](https://user-images.githubusercontent.com/98400664/234172820-079d9d9e-c22b-4cd2-80ba-f1732b08860a.png)
 
 Tomando en cuenta el objetivo en cuanto a la latencia en la respuesta, incrementando la cantidad de peticiones hasta llegar los 10 minutos por archivo.
 Lo más cercano antes de que el sistema desde de fallar en responder, es realizar 5000 peticiones simultaneas distribuidas en una ventana de 60 segundos. Teniendo una taza de peticiones de 83 peticiones por segundo. 
 
-** Gráfico de la respuesta **
+**Gráfico de la respuesta**
 
 ![Screenshot 2023-04-24 at 11 01 41 PM](https://user-images.githubusercontent.com/98400664/234171583-5ff7ef5f-9bfa-48f3-bbbd-b23a59e57b67.png)
 
