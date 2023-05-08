@@ -68,6 +68,7 @@ Para nuestro análisis haremos uso de la herramienta JMeter, en una instancia qu
 
 ### Escenario 1 - Escenario de carga
 **Datos usados para la prueba**
+
 ![Screenshot 2023-05-07 at 11 54 39 PM](https://user-images.githubusercontent.com/98400664/236740013-e344fdc6-bfa7-4c89-a7b9-2b4f5b886ad9.png)
 
 Tomando en cuenta 30 peticiones repartidas en 30 segundos, realizando un total de 1 petición por segundo. Permite al sistema mantener la condición de que la latencia en la respuesta sea igual o menos a 1500ms.
@@ -79,11 +80,13 @@ Tomando en cuenta 30 peticiones repartidas en 30 segundos, realizando un total d
 
 ### Escenario 2 - Escenario de capacidad
 **Datos usados para la prueba**
+
 ![Screenshot 2023-05-08 at 12 17 10 AM](https://user-images.githubusercontent.com/98400664/236739937-d3e2a5aa-c58e-44e5-bc14-7ae977807ccd.png)
 
 Tomando en cuenta el objetivo en cuanto a la latencia en la respuesta, incrementando la cantidad de peticiones hasta llegar los 10 minutos por archivo. Lo más cercano antes de que el sistema desde de fallar en responder, es realizar 5000 peticiones simultaneas distribuidas en una ventana de 60 segundos. Teniendo una taza de peticiones de 83 peticiones por segundo.
 
 **Gráfico de la respuesta**
+
 ![Screenshot 2023-05-08 at 12 08 55 AM](https://user-images.githubusercontent.com/98400664/236739827-0fef8a29-df6f-49d2-8151-18d5530960b8.png)
 
 **Nota: Con la utilización del balanceador de carga y las políticas de auto escalado, a pesar de experimentar un volumen alto de peticiones el modulo de API disminuyo el tiempo de respuesta de 1 minuto a 1,5 segundos**
