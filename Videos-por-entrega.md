@@ -4,4 +4,4 @@
 ## Entrega 2
 [Despliegue manual en la nube pública GCP](https://uniandes-my.sharepoint.com/:v:/g/personal/je_guerreroa1_uniandes_edu_co/ESJXfsK3XZdJnYnR-ohCC_wBxvD4uONDoYusrO0BX_gYJA?e=htrlEG)
 ## Entrega 3
-[[Implementación grupo de instancias, política de auto escalado y balanceador de carga para capa API]](https://uniandes-my.sharepoint.com/:v:/g/personal/je_guerreroa1_uniandes_edu_co/EYB1GlfJqddOvhRLN_VPYdwBAvTN21bAyt7x_Sjpj-y8Kw?e=kSzjYO)
+[Implementación grupo de instancias, política de auto escalado y balanceador de carga para capa API](https://uniandes-my.sharepoint.com/:v:/g/personal/je_guerreroa1_uniandes_edu_co/EYB1GlfJqddOvhRLN_VPYdwBAvTN21bAyt7x_Sjpj-y8Kw?e=kSzjYO)
