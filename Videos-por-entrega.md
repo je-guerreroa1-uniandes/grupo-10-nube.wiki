@@ -8,4 +8,4 @@
 
 ## Entrega 4
 
-[Implementación de autoescalado para capa backend](https://uniandes-my.sharepoint.com/:v:/g/personal/je_guerreroa1_uniandes_edu_co/EZKbub0loC9Ovcen27KQEGsBBkF3YfnJe3PNTrJEt-Pj6Q)
+[Implementación de autoescalado para capa backend](https://uniandes-my.sharepoint.com/:v:/g/personal/je_guerreroa1_uniandes_edu_co/EZKbub0loC9Ovcen27KQEGsBFBfR5YErsftPdTZ9G-4gmQ?e=m0PCyT)
