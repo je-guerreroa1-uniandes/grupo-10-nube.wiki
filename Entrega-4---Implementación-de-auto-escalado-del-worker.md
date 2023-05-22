@@ -8,10 +8,25 @@
 * Utilizar un sistema escalable de paso de mensajes entre los servidores Web y los workers como es el caso de las colas.
 * Ejecutar pruebas de estrés de la aplicación tanto para los servidores web como para los procesos que ejecutan trabajos en batch (workers).
 
-## Diagrama de despliegue actualizando de VMs a servicios de google
+## Cambios en arquitectura
+
+### Migración de VMs a servicios de google
 
 ![DiagramasDespliegueServiciosGoogle](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/bcfcf9f7-8739-40ee-994d-d634e59a1642)
 
-## Diagrama de despliegue para escalado de worker
+> Se realiza el reemplazo de los servicios de pila de mensajes, base de datos y manejo de archivos a servicios de google propiamente. 
+
+### Diagrama de despliegue para escalado de worker
 
 ![DiagramasAutoscalingWorker](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/057c87dc-2d46-43e7-acd8-3f2fb0648060)
+
+## Configuración de autoescalado para capa web
+
+[Auto escalado para capa web](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/wiki/Entrega-3-Implementación-de-auto-escalado-de-capa-API)
+
+## Configuración de autoescalado para cap worker
+## Template instance para el worker
+
+## Creación de instance group
+
+## Configuración de política de autoescalado
