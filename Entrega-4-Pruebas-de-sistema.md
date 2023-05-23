@@ -1,9 +1,9 @@
 ## Objetivo(s)
-* Analizar la capacidad de carga de archivos de nuestro sistema al ser desplegado en la nube, haciendo uso de un instance Group y políticas de auto escalado
+* Ejecutar pruebas de estrés de la aplicación tanto para los servidores web como para los procesos que ejecutan trabajos en batch (workers).
 
 ## Objetivos específicos
 * Analizar la respuesta del sistema al someterlo a carga de archivos (5Mib cada uno) por un instante de tiempo
-* Analizar el sistema tratando de encontrar la carga máxima que soporta nuestro sistema
+* Analizar la respuesta del worker agregando el esquema de auto escalado.
 
 ## Descripción general 
 
