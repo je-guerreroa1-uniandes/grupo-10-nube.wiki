@@ -47,15 +47,9 @@ Cada una de las máquinas virtuales cuenta con las siguientes especificaciones d
 
 Cada una corre con la imagen de un sistema operativo Linux, distribución Ubuntu 18.04 LTS
 
-**Maquina virtual con JMeter**
-
-Se va a realizar el montaje de JMeter en una máquina virtual con las siguientes características de infraestructura:
-<img width="544" alt="Screenshot 2023-04-24 at 10 46 23 AM" src="https://user-images.githubusercontent.com/98400664/234049046-e5d764e1-c411-4143-9a4c-1bf53bfaf02e.png">
-Con un sistema operativo Ubuntu 18.04 LTS
- 
 ## Herramientas para la prueba
 
-Para nuestro análisis haremos uso de la herramienta JMeter, en una instancia que comparte el mismo segmento de red de las máquinas virtuales que componen nuestro sistema.
+Para nuestro análisis haremos uso de la herramienta JMeter.
 
 ## Métricas 
 
@@ -65,6 +59,23 @@ Para nuestro análisis haremos uso de la herramienta JMeter, en una instancia qu
 
 ## Resultados
 
+### Configuración base sin auto escalado y servicios de google
+
+### Carga de archivos en cloud store desde el rest api
+
+![Screenshot 2023-05-21 at 11 29 29 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/37937acb-f9fe-4e1c-bfa6-74390770be48)
+
+#### Publicación de mensaje desde el rest api
+
+<img width="2697" alt="Screenshot 2023-05-21 at 11 29 21 AM" src="https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/54ab7243-f65a-490c-a4c1-b3a18356823a">
+
+#### Tiempo de procesamiento de un archivo
+
+![Screenshot 2023-05-21 at 11 29 14 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/210796c5-e888-4fa2-b067-e17465c39a62)
+
+![Screenshot 2023-05-21 at 10 20 07 PM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/aa7f7fc5-6740-40a5-bf44-08efec45ada5)
+
+> Se puede evidenciar que en promedio el archivo de prueba toma alrededor de 51 segundo para ser comprimido por la instancia del worker
 
 ### Escenario 1 - Escenario de carga
 **Datos usados para la prueba**
@@ -74,7 +85,8 @@ Para nuestro análisis haremos uso de la herramienta JMeter, en una instancia qu
 Tomando en cuenta 30 peticiones repartidas en 30 segundos, realizando un total de 1 petición por segundo. Permite al sistema mantener la condición de que la latencia en la respuesta sea igual o menos a 1500ms.
 
 **Gráfico de la respuesta**
-![Screenshot 2023-05-07 at 11 54 05 PM](https://user-images.githubusercontent.com/98400664/236739992-9c778cfc-0aa4-490d-962b-3f4b9285aa31.png)
+
+![Screenshot 2023-05-22 at 9 51 09 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/69c96d63-2a11-4784-95ca-6769919950a1)
 
 **Nota: Se hace notable la mejora de la latencia al utilizar el grupo de auto escalado y el balanceado de carga de 1700ms a 1090ms.**
 
@@ -87,12 +99,32 @@ Tomando en cuenta el objetivo en cuanto a la latencia en la respuesta, increment
 
 **Gráfico de la respuesta**
 
-![Screenshot 2023-05-08 at 12 08 55 AM](https://user-images.githubusercontent.com/98400664/236739827-0fef8a29-df6f-49d2-8151-18d5530960b8.png)
+![Screenshot 2023-05-22 at 9 55 53 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/a5e14586-48ad-4014-81e7-b33b96946b76)
+
 
 **Nota: Con la utilización del balanceador de carga y las políticas de auto escalado, a pesar de experimentar un volumen alto de peticiones el modulo de API disminuyo el tiempo de respuesta de 1 minuto a 1,5 segundos**
 
+## Monitoreo worker
+
+### Instance group
+
+#### Escenario 1
+
+![Screenshot 2023-05-22 at 10 03 08 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/6b89b90f-4aff-4f2d-9377-e07eb8b93017)
+
+#### Escenario 2
+
+![Screenshot 2023-05-22 at 10 03 35 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/faccd2ac-611f-497f-b689-28b962131b25)
+
+### Google pub sub
+
+![Screenshot 2023-05-22 at 10 03 15 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/35b1ef06-4642-4a67-aeff-43ad4f409771)
+
+
 ## Conclusiones
 
-* Al validar el escenario de carga en nuestro sistema con una instancia inicialmente y pasando a una arquitectura con un grupo de auto escalado, balanceando las peticiones entre diferentes nodos de procesamiento. Se disminuye el tiempo de procesamiento de las peticiones. 
+* Al validar el escenario de carga en nuestro sistema con una instancia inicialmente y pasando a una arquitectura con un grupo de auto escalado, las peticiones del lado del usuario no se ven afectadas en tiempo de respuesta. Pero del lado del worker se distribuyo el trabajo entre las diferentes instancias en el instance group.
 
-* Al incrementar la cantidad de nodos de procesamiento y distribuir la carga a la que se encuentra sometido el sistema. Mejora la capacidad de respuesta del sistema, pasando de un throughput de 290.000 peticiones/minuto a 848.000 peticiones/minuto. Así mismo disminuyendo el tiempo de respuesta notablemente. 
+* Al incrementar la cantidad de nodos de procesamiento y distribuir la carga a la que se encuentra sometido el sistema. No mejora el tiempo de procesamiento de cada worker, pero permite que el trabajo se pueda realizar en paralelo por parte de los workers que irán procesando los mensajes en el orden que van llegando, evacuando la cola de mensajes a medida que van completando el trabajo en curso.
+
+* Tener en cuenta los nombres de los archivos de pruebas, al dejar el mismo nombre para los archivos de pruebas, los workers colisionaron entre ellos al momento de trabajar. 
