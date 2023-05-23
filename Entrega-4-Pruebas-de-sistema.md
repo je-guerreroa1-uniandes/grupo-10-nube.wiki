@@ -7,9 +7,9 @@
 
 ## Descripción general 
 
-El sistema bajo pruebas se encuentra distribuido entre 3 máquinas virtuales y un grupo de instancias expuesto a través de un balanceado de carga, administrador con políticas de auto escalado. Un worker asíncrono, comunicadas entre sí por un base de datos y una instancia de redis como cola de mensajes.
-Adicional a la entrega anterior se configura una maquina virtual para realizar el manejo de archivos, implementando un servidor NFS. Vinculado a la instancia de la API y el worker para realizar el tratamiento de los archivos.
-Teniendo en cuenta esta configuración deseamos verificar como se comporta el sistema al someterlo a carga haciendo uso de la herramienta Jmeter desde una instancia en el mismo segmento de red de las demás VMs.
+El sistema bajo pruebas se encuentra distribuido entre 4 máquinas virtuales y un grupo de instancias expuesto a través de un balanceado de carga, administrador con políticas de auto escalado. Un instance group de 4 instancias de workers asíncronos, comunicadas con el api por un base de datos Google Cloud SQL y una instancia de Google Cloud PubSub como cola de mensajes.
+Adicional a la entrega anterior se configura una maquina virtual para realizar el manejo de archivos, implementando un bucket de Google Cloud Storage. Vinculado a la instancia de la API y el worker para realizar el tratamiento de los archivos.
+
 
 ## Tipos de pruebas a realizar
 
