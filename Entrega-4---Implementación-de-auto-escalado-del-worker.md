@@ -25,8 +25,29 @@
 [Auto escalado para capa web](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/wiki/Entrega-3-Implementación-de-auto-escalado-de-capa-API)
 
 ## Configuración de autoescalado para cap worker
+
 ## Template instance para el worker
+
+<img width="567" alt="Screenshot 2023-05-21 at 8 19 05 PM" src="https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/e745d68a-67a1-449f-a5b8-5220113d9ae6">
+
+<img width="722" alt="Screenshot 2023-05-21 at 8 24 31 PM" src="https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/cd08dddd-a318-4a38-bbda-9b29ecf7517b">
+
 
 ## Creación de instance group
 
+![Screenshot 2023-05-22 at 9 01 41 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/f17d5816-5ff3-497a-9a13-f8122bb167fa)
+
+![Screenshot 2023-05-22 at 9 11 45 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/b87b6de1-6007-468d-8ce1-e2f7326ed0e2)
+
+![Screenshot 2023-05-22 at 9 13 04 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/c90d0dfc-ee14-409e-9418-cca06740fd1b)
+
+
+![Screenshot 2023-05-22 at 9 14 52 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/47215308-7061-4718-a927-cd4e1c26d2ec)
+
+
 ## Configuración de política de autoescalado
+
+![Screenshot 2023-05-22 at 9 01 41 AM](https://github.com/je-guerreroa1-uniandes/grupo-10-nube/assets/98400664/43a7f294-e697-4626-a4b4-4223cf7ceee6)
+
+
+
